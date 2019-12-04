@@ -24,6 +24,7 @@
 
 ***
 ## Major Classes and Methods
+<a name="major"></a> 
 * The `Quadline` class contains the logic behind the whole game
   * `make_move`: makes a move for the current player at the specified column.
   * `is_game_over`: returns whether the game is over or not.
@@ -45,6 +46,22 @@
   * `check_quadline`: given the location and the direction, checks to see if that specified direction results in a quadline.
   * `is_quadline`: checks if a quadline has been formed on the grid.
   * `available_moves`: checks if the grid still has available moves.
+
+***
+## Extending the Game
+<a name="extend"></a>
+**Option 1: Add Animations**
+* You can add animations by adding effects for token drops.
+* Use the pyGame module to add animations to the game.
+
+**Option 2: Make the GUI more appealing**
+* You can change the board color, token color, font of buttons, the board size, etc. in the `QuadlineGUI` class. You can trace the code through helpful comments in the `__init__` method.
+
+**Option 3: Implement Different Game Strategies**
+* You can moke up with different strategies to play the game against a computer.
+* An example strategy can be implementing a computer player that makes the best possible move. 
+
+
   
 
 
