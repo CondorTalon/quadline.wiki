@@ -63,8 +63,7 @@
 * make the move that results in it having the longest line of tokens. 
 
 **Option 4: Change the Board Size**
-* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for
-* plays that are not even imaginable in the deafult board!
+* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for plays that are not even imaginable in the deafult board!
   
 
 
