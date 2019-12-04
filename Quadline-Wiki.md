@@ -19,7 +19,7 @@
 * `MANUAL FOR QUADLINE.pdf` PDF file for manual
 * `Player.py` contains Python source code
 * `Quadline.py` contains Python source code
-*`QuadlineGUI.py` contains Python source code
+* `QuadlineGUI.py` contains Python source code
 * `Quadline.py` contains Python source code
 
 ***
@@ -35,9 +35,9 @@
 * `QuadlineGUI` provides the user interface for the game
   * `__init__`: instantiates and creates the GUI for the whole game.
 * `QuadlineGrid` represents the grid on which the game is played
-  *`__init__`: instantiates a new grid
-  *`grid_string`: prints the Quadline grid
-  *`check_bounds`: checks if the specified row and column are in the grid location.
+  * `__init__`: instantiates a new grid
+  * `grid_string`: prints the Quadline grid
+  * `check_bounds`: checks if the specified row and column are in the grid location.
   * `valid_column`: checks if there is space in the column specified that new tokens can occupy.
   * `depth`: returns the lowest unspecified place in the column
   * `drop_token`: adds the player token in the grid at the specified column and returns the result of the move
