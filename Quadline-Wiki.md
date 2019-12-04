@@ -60,10 +60,10 @@
 **Option 3: Implement Different Game Strategies**
 * You can create computer players with different strategies to play against you, or even have them play against each other.
 * An example strategy can be implementing a computer player that makes the best possible move, i.e. A player that always
-* make the move that results in it having the longest line of tokens. 
+make the move that results in it having the longest line of tokens. 
 
 **Option 4: Change the Board Size**
-* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for plays that are not even imaginable in the deafult board!
+* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for plays that are not even imaginable in the default board!
   
 
 
