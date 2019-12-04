@@ -58,10 +58,13 @@
 * You can change the board color, token color, font of buttons, the board size, etc. in the `QuadlineGUI` class. You can trace the code through helpful comments in the `__init__` method.
 
 **Option 3: Implement Different Game Strategies**
-* You can moke up with different strategies to play the game against a computer.
-* An example strategy can be implementing a computer player that makes the best possible move. 
+* You can create computer players with different strategies to play against you, or even have them play against each other.
+* An example strategy can be implementing a computer player that makes the best possible move, i.e. A player that always
+* make the move that results in it having the longest line of tokens. 
 
-
+**Option 4: Change the Board Size**
+* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for
+* plays that are not even imaginable in the deafult board!
   
 
 
