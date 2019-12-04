@@ -51,19 +51,19 @@
 ## Extending the Game
 <a name="extend"></a>
 **Option 1: Add Animations**
-* You can add animations by adding effects for token drops.
+* You can add animations and effects for actions such as when a player drops a token or when a player wins.
 * Use the pyGame module to add animations to the game.
 
 **Option 2: Make the GUI more appealing**
-* You can change the board color, token color, font of buttons, the board size, etc. in the `QuadlineGUI` class. You can trace the code through helpful comments in the `__init__` method.
+* You are free to change the color of the board, the token, and the background, or the button font, the size of the board compared to the game window, etc., in the `QuadlineGUI` class. You can read helpful comments in the `__init__` method to understand how existing code works and modify as you please.
 
 **Option 3: Implement Different Game Strategies**
 * You can create computer players with different strategies to play against you, or even have them play against each other.
 * An example strategy can be implementing a computer player that makes the best possible move, i.e. A player that always
 make the move that results in it having the longest line of tokens. 
 
-**Option 4: Change the Board Size**
-* You can change the size of the board as you please. While shrinking the board may not be much fun, enlarging it allows for plays that are not even imaginable in the default board!
+**Option 4: Bend the Rules**
+* You can change the rules of the game as you please. Try changing the board dimensions, the sequence that players play, or even disable the gravity so that you play by pushing the tokens instead! The code of Quadline can be easily adjusted to fit your needs and wants.
   
 
 
